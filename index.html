@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Actividad 8</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Actividad 8</h1>
+        <h2>Transiciones básicas</h2>
+
+        <button class="btn-hover">
+        Pasa el mouse
+        </button>
+
+        <div class="box-opacity" onclick="toggleOpacity()">
+        Haz click para cambiar opacidad
+        </div>
+
+        <h2>Transformaciones</h2>
+
+        <img src="https://img.kwcdn.com/product/fancy/1a1fc67a-aa8f-49af-a4d6-e1e929b06896.jpg?imageMogr2/crop/482x642%7CimageView2/2/w/800/q/70/format/avif"
+        class="image" onclick="move(this)">
+
+        <img src="https://img.kwcdn.com/product/fancy/2a75ba4c-f5d1-47e8-a7cb-eea630acb4cc.jpg?imageView2/2/w/800/q/70/format/avif" 
+        class="turning-img">
+
+        <img src="https://img.kwcdn.com/product/fancy/6365a398-74ba-4499-88b5-3593388b49a1.jpg?imageView2/2/w/800/q/70/format/avif"
+        class="image"onclick="imgScale(this)">
+
+        
+        <h2 class="login-text">Login</h2>
+
+        <form onsubmit="validate(event)">
+
+            <input id="usuario" placeholder="Usuario">
+
+            <input id="password" type="password" placeholder="Contraseña">
+
+            <button class="send" id="btnSend">
+                Iniciar sesión
+            </button>
+
+        </form>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,179 @@
+/* Estilos del body*/
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    background:#ffffff;
+    text-align:center;
+    padding:40px;
+    transition: background-color 2s ease;
+}
+
+/* Contenedor */
+
+.container {
+    max-width:600px;
+    margin:auto;
+    padding:40px;
+    border-radius:20px;
+    background:#efffff;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* botón */
+
+.btn-hover  {
+    padding:15px 30px;
+    border:none;
+    border-radius:20px;
+    background:#c58cda;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+
+    transition-property: background, transform;
+    transition-duration:0.4s;
+    transition-timing-function:ease;
+    transition-delay:0.05s;
+}
+
+.btn-hover:hover {
+    background:#fe98a6;
+    transform:scale(1.1);
+}
+
+/* Box */
+
+.box-opacity {
+    width:220px;
+    height:120px;
+    background:#ffcfa2;
+    margin:30px auto;
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+
+    transition: opacity 0.5s ease;
+}
+
+.box-opacity.active {
+opacity:0.3;
+}
+
+/* Imagen */
+
+.image {
+    width:180px;
+    margin:20px;
+    cursor:pointer;
+    border-radius:20px;
+    transition: transform 0.5s ease;
+}
+
+/* Movimiento */
+
+.move {
+    transform:translateX(200px);
+}
+
+/* Rotacion */
+
+.turning-img {
+    width:190px;
+    margin:100px;
+}
+
+.turning-img:hover{
+    transition: transform 0.5s ease;
+    transform:rotate(360deg);
+}
+
+/* Escala */
+
+.big{
+    transform:scale(1.4);
+}
+
+/* Formulario */
+
+form {
+    padding: 10px 50px 100px 50px;
+}
+
+.login-text {
+    padding-top: 150px;
+}
+
+input {
+    display:block;
+    margin:10px auto;
+    padding:12px;
+    border-radius:12px;
+    border:2px solid #ddd;
+    width:220px;
+}
+
+button.send {
+    padding:12px 25px;
+    border:none;
+    border-radius:20px;
+    background:#c58cda;
+    color:white;
+    cursor:pointer;
+    width: 50%;
+}
+
+/* Animacion del botón */
+
+button.animate {
+    animation: send 0.6s forwards;
+}
+
+@keyframes send {
+
+0% {
+    transform:translateY(0);
+}
+
+50% {
+    transform:translateY(-10px);
+    background:#fe98a6;
+}
+
+100% {
+    transform:translateY(0);
+}
+
+}
+
+/* Error */
+
+.error {
+    border-color:#fe98a6;
+    animation: shake 0.4s;
+}
+
+@keyframes shake {
+
+    0% {
+        transform:translateX(0);
+    }
+
+    25%{
+        transform:translateX(-5px);
+    }
+
+    50% {
+        transform:translateX(5px);
+    }
+
+    75% {
+        transform:translateX(-5px);
+    }
+
+    100% {
+        transform:translateX(0);
+    }
+
+}
